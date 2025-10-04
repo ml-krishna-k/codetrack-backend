@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: firestore-gemini-api
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: FIREBASE_PROJECT_ID
+        value: code-portal-web
+      - key: FIRESTORE_COLLECTION
+        value: users
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: MAX_QUERY_RESULTS
+        value: 100
+      - key: LOG_LEVEL
+        value: INFO
