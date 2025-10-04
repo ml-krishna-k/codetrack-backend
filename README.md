@@ -30,6 +30,34 @@ Required environment variables:
 - `FIRESTORE_COLLECTION` - Default collection name (default: users)
 - `MAX_QUERY_RESULTS` - Maximum results per query (default: 100)
 
+### Setting up Environment Variables
+
+1. Copy the example configuration:
+
+   ```bash
+   cp config.example.env .env
+   ```
+
+2. Edit `.env` file with your actual values:
+
+   ```bash
+   # Update these values with your actual credentials
+   FIREBASE_PROJECT_ID=your-project-id
+   GEMINI_API_KEY=your-actual-gemini-api-key
+   ```
+
+3. **Important**: Never commit your `.env` file or `firebase-service-account.json` to version control. These files are already included in `.gitignore`.
+
+## Repository Structure
+
+This repository includes a comprehensive `.gitignore` file that excludes:
+
+- **Sensitive files**: `.env`, `firebase-service-account.json`, API keys
+- **Python artifacts**: `__pycache__/`, `*.pyc`, `*.pyo`, build directories
+- **IDE files**: `.vscode/`, `.idea/`, editor-specific configurations
+- **OS files**: `.DS_Store` (macOS), `Thumbs.db` (Windows)
+- **Temporary files**: logs, cache, temporary directories
+
 ## Deployment on Render
 
 1. Fork this repository
