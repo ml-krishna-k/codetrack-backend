@@ -1,6 +1,6 @@
-# Firestore Query API with Gemini
+# Firestore Query API with LLM
 
-A FastAPI backend that converts natural language queries to Firestore database queries using Google Gemini AI.
+A FastAPI backend that converts natural language queries to Firestore database queries using LLM.
 
 ## Features
 
